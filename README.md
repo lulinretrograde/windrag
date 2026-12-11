@@ -34,3 +34,10 @@ Put a shortcut to `windrag.exe` in `shell:startup`.
 
 Windows does not let a normal process move windows of elevated (admin)
 programs. Run windrag as administrator if you need that.
+
+# MacOS version  
+To have equivalent functionality on MacOS use the hidden setting
+```
+defaults write -g NSWindowShouldDragOnGesture -bool true
+```
+then restart your apps.
